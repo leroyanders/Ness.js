@@ -67,7 +67,7 @@
     "@nessframework/cache": "^8.0.0",
     "@nessframework/instrumentation": "^8.0.0",
     "node-fetch": "^3.3.2",
-    "react-router": "8.3.0"
+    "react-router": "8.5.1"
   },
   "engines": {
     "node": ">=20.19.0"
